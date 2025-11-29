@@ -1,0 +1,38 @@
+Medical Knowledge Base for Health Assistant
+
+Diabetes Management:
+- Normal blood sugar levels: Fasting 70-100 mg/dL, Postprandial <140 mg/dL
+- Precautions: Monitor blood sugar regularly, avoid sugary foods, exercise daily
+- Food items: Low glycemic index foods like vegetables, whole grains, lean proteins, avoid processed sugars
+
+Hypertension (High Blood Pressure):
+- Normal BP: <120/80 mmHg
+- Precautions: Reduce salt intake, maintain healthy weight, regular check-ups, stress management
+- Food items: DASH diet - fruits, vegetables, low-fat dairy, whole grains, limit sodium
+
+Heart Disease:
+- Risk factors: High cholesterol, smoking, obesity
+- Precautions: Quit smoking, control cholesterol, regular exercise, healthy diet
+- Food items: Mediterranean diet - olive oil, fish, nuts, fruits, vegetables, limit red meat
+
+General Health Tips:
+- Stay hydrated, eat balanced meals, get adequate sleep
+- Precautions for infections: Wash hands, get vaccinated
+- Food items: Antioxidants-rich foods like berries, leafy greens, nuts
+
+Cancer Prevention:
+- Avoid tobacco, limit alcohol, maintain healthy weight
+- Precautions: Regular screenings, sun protection
+- Food items: Plant-based diet, cruciferous vegetables, green tea
+
+Allergies:
+- Common triggers: Pollen, dust, food items like nuts, dairy
+- Precautions: Identify triggers, carry medications, avoid allergens
+- Food items: Depending on allergy, alternatives like hypoallergenic foods
+
+Mental Health:
+- Symptoms: Anxiety, depression, stress
+- Precautions: Therapy, medication if needed, healthy lifestyle
+- Food items: Omega-3 rich foods like fish, walnuts, foods with B vitamins
+
+This is a sample knowledge base. In a real application, use comprehensive medical databases.

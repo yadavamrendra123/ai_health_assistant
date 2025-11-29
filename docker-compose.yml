@@ -1,0 +1,26 @@
+version: '3.8'
+
+services:
+  health-assistant:
+    build: .
+    ports:
+      - "8501:8501"  # Streamlit UI
+      - "8000:8000"  # FastAPI
+    volumes:
+      - ./logs:/app/logs
+      - ./data:/app/data:ro
+      - health_db:/app/health_assistant.db
+    environment:
+      - PYTHONPATH=/app
+    env_file:
+      - .env
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+
+volumes:
+  health_db:
